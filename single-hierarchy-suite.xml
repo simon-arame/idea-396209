@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!-- control: both classes share one base class, so only one class owns @BeforeSuite methods -->
+<suite name="Single hierarchy suite">
+    <test name="All">
+        <classes>
+            <class name="repro.ATest"/>
+            <class name="repro.A2Test"/>
+        </classes>
+    </test>
+</suite>

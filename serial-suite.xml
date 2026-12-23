@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!-- no "parallel" attribute: everything runs on one thread -->
+<suite name="Serial suite">
+    <test name="All">
+        <classes>
+            <class name="repro.ATest"/>
+            <class name="repro.BTest"/>
+        </classes>
+    </test>
+</suite>
